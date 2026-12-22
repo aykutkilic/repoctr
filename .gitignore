@@ -24,3 +24,5 @@ firebase-debug.log
 
 # Claude Code
 .claude/
+
+release-assets/
